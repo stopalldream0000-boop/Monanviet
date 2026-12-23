@@ -1,0 +1,7 @@
+MÓN ĂN VIỆT
+Giải nén toàn bộ trước khi chơi.
+
+PC: bấm đúp index.html (Chrome, Edge).
+Android: giải nén bằng ứng dụng Tệp, mở index.html bằng Chrome. Nếu không mở được, dùng cách đưa lên web.
+iPhone/iPad: ứng dụng Tệp không chạy được game HTML. Đưa cả thư mục lên web có HTTPS (Netlify Drop, GitHub Pages),
+mở link bằng Safari > Chia sẻ > Thêm vào MH chính. Sau lần đầu chơi được khi mất mạng.
